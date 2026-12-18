@@ -1,0 +1,23 @@
+[
+  {
+    "U": 6.58195090518222,
+    "min_radius": 2.995448995231986,
+    "observer": 1,
+    "node": 4,
+    "modulus_bits": 38
+  },
+  {
+    "U": 6.59195090518222,
+    "min_radius": 2.9999999999999996,
+    "observer": 1,
+    "node": 4,
+    "modulus_bits": 38
+  },
+  {
+    "U": 6.601950905182219,
+    "min_radius": 3.004551004768014,
+    "observer": 1,
+    "node": 4,
+    "modulus_bits": 38
+  }
+]
